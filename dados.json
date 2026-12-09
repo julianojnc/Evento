@@ -1,7 +1,7 @@
 {
   "evento": "Evento Facom",
   "versao": "1.0",
-  "ultimaAtualizacao": "2026-12-01T16:29:00.756Z",
+  "ultimaAtualizacao": "2026-12-09T13:33:57.973Z",
   "futebol": {
     "equipes": [
       {
@@ -31,15 +31,6 @@
           "Raul Da Silva Santos"
         ],
         "dataCadastro": "2026-11-23T10:51:02.244Z"
-      },
-      {
-        "id": "futebol-mwtfkzf4-nbxu",
-        "nome": "Silicato",
-        "capitao": "Ronald",
-        "jogadores": [
-          "Kleber"
-        ],
-        "dataCadastro": "2026-11-23T15:38:57.232Z"
       }
     ],
     "chaveamento": null
