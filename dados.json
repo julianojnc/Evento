@@ -1,7 +1,7 @@
 {
   "evento": "Evento Facom",
   "versao": "1.0",
-  "ultimaAtualizacao": "2026-12-09T13:38:22.056Z",
+  "ultimaAtualizacao": "2026-12-10T16:06:59.038Z",
   "futebol": {
     "equipes": [
       {
@@ -31,6 +31,24 @@
           "Raul Da Silva Santos"
         ],
         "dataCadastro": "2026-11-23T10:51:02.244Z"
+      },
+      {
+        "id": "futebol-mxhr2ifx-4haz",
+        "nome": "Jamaica FC",
+        "capitao": "Filipe",
+        "jogadores": [
+          "Filipe",
+          "Matheus",
+          "Giovanni",
+          "Marcelo",
+          "Riquelme",
+          "Bruno",
+          "Benedito",
+          "Daniel",
+          "José Domingos",
+          "Thalisson"
+        ],
+        "dataCadastro": "2026-12-10T16:06:59.038Z"
       }
     ],
     "chaveamento": null
