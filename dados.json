@@ -1,7 +1,7 @@
 {
   "evento": "Evento Facom",
   "versao": "1.0",
-  "ultimaAtualizacao": "2026-12-18T00:49:32.028Z",
+  "ultimaAtualizacao": "2026-12-18T14:32:22.705Z",
   "futebol": {
     "equipes": [
       {
@@ -140,6 +140,13 @@
         "jogador1": "Rafael Correa",
         "jogador2": "Jeferson Carvalho",
         "dataCadastro": "2026-12-18T00:49:32.027Z"
+      },
+      {
+        "id": "domino-mxt37nw0-ns76",
+        "nomeDupla": "Ramon e Potencia",
+        "jogador1": "Ramon",
+        "jogador2": "Paulo",
+        "dataCadastro": "2026-12-18T14:32:22.704Z"
       }
     ],
     "chaveamento": null
