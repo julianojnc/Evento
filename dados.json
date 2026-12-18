@@ -1,7 +1,7 @@
 {
   "evento": "Evento Facom",
   "versao": "1.0",
-  "ultimaAtualizacao": "2026-12-18T00:47:57.718Z",
+  "ultimaAtualizacao": "2026-12-18T00:49:32.028Z",
   "futebol": {
     "equipes": [
       {
@@ -133,6 +133,13 @@
         "jogador1": "Thalisson",
         "jogador2": "Benedito",
         "dataCadastro": "2026-12-10T17:10:15.799Z"
+      },
+      {
+        "id": "domino-mxs9th8b-rew6",
+        "nomeDupla": "Dia e Noite",
+        "jogador1": "Rafael Correa",
+        "jogador2": "Jeferson Carvalho",
+        "dataCadastro": "2026-12-18T00:49:32.027Z"
       }
     ],
     "chaveamento": null
