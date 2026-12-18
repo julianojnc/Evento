@@ -1,7 +1,7 @@
 {
   "evento": "Evento Facom",
   "versao": "1.0",
-  "ultimaAtualizacao": "2026-12-10T17:10:15.800Z",
+  "ultimaAtualizacao": "2026-12-18T00:47:57.718Z",
   "futebol": {
     "equipes": [
       {
@@ -49,6 +49,22 @@
           "Thalisson"
         ],
         "dataCadastro": "2026-12-10T16:06:59.038Z"
+      },
+      {
+        "id": "futebol-mxs9rggl-jrqx",
+        "nome": "Pavimentação FCB",
+        "capitao": "Rafael Correa",
+        "jogadores": [
+          "RAFAEL CORRÊA",
+          "FÁBIO SILVA",
+          "JEFERSON CARVALHO",
+          "RAMON",
+          "JEFERSON SILVA",
+          "GLEIDISON",
+          "MANJUBA",
+          "CABEÇA"
+        ],
+        "dataCadastro": "2026-12-18T00:47:57.717Z"
       }
     ],
     "chaveamento": null
